@@ -1,0 +1,21 @@
+# ===== 通用 =====
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+*.iml
+
+# ===== Java / Maven =====
+seller-backend/target/
+seller-backend/backend.log
+
+# H2 数据库文件（本地数据，不上传）
+seller-backend/data/
+data/
+
+# ===== Node / Vue 前端 =====
+seller-frontend/node_modules/
+seller-frontend/dist/
+seller-frontend/vite.log
+seller-frontend/dev-server.log
+seller-frontend/tsconfig.tsbuildinfo
