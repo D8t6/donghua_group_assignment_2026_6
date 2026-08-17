@@ -1,0 +1,146 @@
+[
+  {
+    "id": 1,
+    "name": "手机数码",
+    "icon": "el-icon-phone",
+    "parentId": 0,
+    "sortOrder": 1,
+    "children": [
+      {
+        "id": 11,
+        "name": "手机",
+        "parentId": 1,
+        "sortOrder": 1,
+        "children": [
+          { "id": 111, "name": "华为", "parentId": 11, "sortOrder": 1, "children": [] },
+          { "id": 112, "name": "小米", "parentId": 11, "sortOrder": 2, "children": [] },
+          { "id": 113, "name": "苹果", "parentId": 11, "sortOrder": 3, "children": [] },
+          { "id": 114, "name": "OPPO", "parentId": 11, "sortOrder": 4, "children": [] },
+          { "id": 115, "name": "vivo", "parentId": 11, "sortOrder": 5, "children": [] }
+        ]
+      },
+      {
+        "id": 12,
+        "name": "电脑办公",
+        "parentId": 1,
+        "sortOrder": 2,
+        "children": [
+          { "id": 121, "name": "笔记本", "parentId": 12, "sortOrder": 1, "children": [] },
+          { "id": 122, "name": "台式机", "parentId": 12, "sortOrder": 2, "children": [] },
+          { "id": 123, "name": "平板电脑", "parentId": 12, "sortOrder": 3, "children": [] }
+        ]
+      },
+      {
+        "id": 13,
+        "name": "摄影摄像",
+        "parentId": 1,
+        "sortOrder": 3,
+        "children": [
+          { "id": 131, "name": "微单相机", "parentId": 13, "sortOrder": 1, "children": [] },
+          { "id": 132, "name": "运动相机", "parentId": 13, "sortOrder": 2, "children": [] }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "家用电器",
+    "icon": "el-icon-display",
+    "parentId": 0,
+    "sortOrder": 2,
+    "children": [
+      {
+        "id": 21,
+        "name": "大家电",
+        "parentId": 2,
+        "sortOrder": 1,
+        "children": [
+          { "id": 211, "name": "冰箱", "parentId": 21, "sortOrder": 1, "children": [] },
+          { "id": 212, "name": "洗衣机", "parentId": 21, "sortOrder": 2, "children": [] },
+          { "id": 213, "name": "空调", "parentId": 21, "sortOrder": 3, "children": [] }
+        ]
+      },
+      {
+        "id": 22,
+        "name": "生活电器",
+        "parentId": 2,
+        "sortOrder": 2,
+        "children": [
+          { "id": 221, "name": "电饭煲", "parentId": 22, "sortOrder": 1, "children": [] },
+          { "id": 222, "name": "空气炸锅", "parentId": 22, "sortOrder": 2, "children": [] },
+          { "id": 223, "name": "吸尘器", "parentId": 22, "sortOrder": 3, "children": [] }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "服饰美妆",
+    "icon": "el-icon-fashion",
+    "parentId": 0,
+    "sortOrder": 3,
+    "children": [
+      {
+        "id": 31,
+        "name": "男装",
+        "parentId": 3,
+        "sortOrder": 1,
+        "children": [
+          { "id": 311, "name": "外套", "parentId": 31, "sortOrder": 1, "children": [] },
+          { "id": 312, "name": "T恤", "parentId": 31, "sortOrder": 2, "children": [] },
+          { "id": 313, "name": "裤装", "parentId": 31, "sortOrder": 3, "children": [] }
+        ]
+      },
+      {
+        "id": 32,
+        "name": "女装",
+        "parentId": 3,
+        "sortOrder": 2,
+        "children": [
+          { "id": 321, "name": "连衣裙", "parentId": 32, "sortOrder": 1, "children": [] },
+          { "id": 322, "name": "上衣", "parentId": 32, "sortOrder": 2, "children": [] },
+          { "id": 323, "name": "半身裙", "parentId": 32, "sortOrder": 3, "children": [] }
+        ]
+      },
+      {
+        "id": 33,
+        "name": "美妆护肤",
+        "parentId": 3,
+        "sortOrder": 3,
+        "children": [
+          { "id": 331, "name": "面部护肤", "parentId": 33, "sortOrder": 1, "children": [] },
+          { "id": 332, "name": "彩妆", "parentId": 33, "sortOrder": 2, "children": [] }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "食品生鲜",
+    "icon": "el-icon-food",
+    "parentId": 0,
+    "sortOrder": 4,
+    "children": [
+      {
+        "id": 41,
+        "name": "休闲食品",
+        "parentId": 4,
+        "sortOrder": 1,
+        "children": [
+          { "id": 411, "name": "坚果蜜饯", "parentId": 41, "sortOrder": 1, "children": [] },
+          { "id": 412, "name": "饼干糕点", "parentId": 41, "sortOrder": 2, "children": [] }
+        ]
+      },
+      {
+        "id": 42,
+        "name": "生鲜果蔬",
+        "parentId": 4,
+        "sortOrder": 2,
+        "children": [
+          { "id": 421, "name": "水果", "parentId": 42, "sortOrder": 1, "children": [] },
+          { "id": 422, "name": "蔬菜", "parentId": 42, "sortOrder": 2, "children": [] }
+        ]
+      }
+    ]
+  }
+]

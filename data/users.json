@@ -1,0 +1,54 @@
+[
+  {
+    "id": 1001,
+    "username": "zhangsan",
+    "password": "123456",
+    "nickname": "张三",
+    "phone": "13800138001",
+    "avatar": "https://picsum.photos/seed/user1/100/100",
+    "role": "user",
+    "createTime": "2025-01-01 10:00:00"
+  },
+  {
+    "id": 1002,
+    "username": "lisi",
+    "password": "123456",
+    "nickname": "李四",
+    "phone": "13800138002",
+    "avatar": "https://picsum.photos/seed/user2/100/100",
+    "role": "user",
+    "createTime": "2025-01-02 10:00:00"
+  },
+  {
+    "id": 2001,
+    "username": "admin",
+    "password": "admin123",
+    "nickname": "系统管理员",
+    "phone": "13900139001",
+    "avatar": "https://picsum.photos/seed/admin/100/100",
+    "role": "admin",
+    "createTime": "2024-01-01 00:00:00"
+  },
+  {
+    "id": 3001,
+    "username": "seller01",
+    "password": "seller123",
+    "nickname": "华为旗舰店",
+    "phone": "13700137001",
+    "avatar": "https://picsum.photos/seed/seller1/100/100",
+    "role": "seller",
+    "shopName": "华为官方旗舰店",
+    "createTime": "2024-06-01 10:00:00"
+  },
+  {
+    "id": 3002,
+    "username": "seller02",
+    "password": "seller123",
+    "nickname": "Apple专营店",
+    "phone": "13700137002",
+    "avatar": "https://picsum.photos/seed/seller2/100/100",
+    "role": "seller",
+    "shopName": "Apple产品专营店",
+    "createTime": "2024-06-01 10:00:00"
+  }
+]

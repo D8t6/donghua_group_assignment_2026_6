@@ -1,0 +1,114 @@
+[
+  {
+    "id": 202501001,
+    "orderNo": "202507010001001",
+    "userId": 1001,
+    "status": "pending_payment",
+    "totalAmount": 6999,
+    "discountAmount": 0,
+    "payAmount": 6999,
+    "paymentMethod": "wechat",
+    "addressId": 1,
+    "consignee": "张三",
+    "phone": "13800138001",
+    "address": "广东省深圳市南山区科技园南区A座1201",
+    "remark": "",
+    "items": [
+      { "productId": 10001, "productName": "华为 Mate 60 Pro", "skuId": 1000101, "spec": "雅丹黑 12+256GB", "price": 6999, "quantity": 1, "image": "https://picsum.photos/seed/huawei1/400/400" }
+    ],
+    "createTime": "2025-07-01 10:30:00",
+    "paymentTime": null,
+    "deliveryTime": null,
+    "confirmTime": null
+  },
+  {
+    "id": 202501002,
+    "orderNo": "202506280002002",
+    "userId": 1001,
+    "status": "pending_ship",
+    "totalAmount": 799,
+    "discountAmount": 0,
+    "payAmount": 799,
+    "paymentMethod": "alipay",
+    "addressId": 1,
+    "consignee": "张三",
+    "phone": "13800138001",
+    "address": "广东省深圳市南山区科技园南区A座1201",
+    "remark": "请发顺丰",
+    "items": [
+      { "productId": 50001, "productName": "Nike Air Force 1 经典运动鞋", "skuId": 5000101, "spec": "42码 纯白", "price": 799, "quantity": 1, "image": "https://picsum.photos/seed/nike1/400/400" }
+    ],
+    "createTime": "2025-06-28 14:00:00",
+    "paymentTime": "2025-06-28 14:05:00",
+    "deliveryTime": null,
+    "confirmTime": null
+  },
+  {
+    "id": 202501003,
+    "orderNo": "202506250003003",
+    "userId": 1001,
+    "status": "pending_receipt",
+    "totalAmount": 9987,
+    "discountAmount": 200,
+    "payAmount": 9787,
+    "paymentMethod": "wechat",
+    "addressId": 1,
+    "consignee": "张三",
+    "phone": "13800138001",
+    "address": "广东省深圳市南山区科技园南区A座1201",
+    "remark": "",
+    "items": [
+      { "productId": 10003, "productName": "小米14 Ultra", "skuId": 1000301, "spec": "黑色 12+256GB", "price": 4599, "quantity": 1, "image": "https://picsum.photos/seed/xiaomi1/400/400" },
+      { "productId": 50002, "productName": "雅诗兰黛 小棕瓶精华液 50ml", "skuId": 5000201, "spec": "50ml 经典款", "price": 899, "quantity": 1, "image": "https://picsum.photos/seed/estee1/400/400" },
+      { "productId": 60001, "productName": "三只松鼠 坚果大礼包 1.2kg", "skuId": 6000101, "spec": "1.2kg 混合坚果", "price": 99, "quantity": 1, "image": "https://picsum.photos/seed/nuts1/400/400" }
+    ],
+    "createTime": "2025-06-25 09:00:00",
+    "paymentTime": "2025-06-25 09:02:00",
+    "deliveryTime": "2025-06-26 15:30:00",
+    "confirmTime": null
+  },
+  {
+    "id": 202501004,
+    "orderNo": "202506200004004",
+    "userId": 1001,
+    "status": "completed",
+    "totalAmount": 14999,
+    "discountAmount": 500,
+    "payAmount": 14499,
+    "paymentMethod": "alipay",
+    "addressId": 1,
+    "consignee": "张三",
+    "phone": "13800138001",
+    "address": "广东省深圳市南山区科技园南区A座1201",
+    "remark": "",
+    "items": [
+      { "productId": 20001, "productName": "MacBook Pro 14英寸 M3 Pro", "skuId": 2000101, "spec": "银色 M3 Pro/18+512", "price": 14999, "quantity": 1, "image": "https://picsum.photos/seed/macbook1/400/400" }
+    ],
+    "createTime": "2025-06-20 11:00:00",
+    "paymentTime": "2025-06-20 11:05:00",
+    "deliveryTime": "2025-06-21 10:00:00",
+    "confirmTime": "2025-06-24 09:00:00"
+  },
+  {
+    "id": 202501005,
+    "orderNo": "202506150005005",
+    "userId": 1002,
+    "status": "completed",
+    "totalAmount": 899,
+    "discountAmount": 0,
+    "payAmount": 899,
+    "paymentMethod": "wechat",
+    "addressId": 3,
+    "consignee": "李四",
+    "phone": "13800138002",
+    "address": "浙江省杭州市西湖区文三路478号华星科技大厦1508",
+    "remark": "",
+    "items": [
+      { "productId": 50002, "productName": "雅诗兰黛 小棕瓶精华液 50ml", "skuId": 5000201, "spec": "50ml 经典款", "price": 899, "quantity": 1, "image": "https://picsum.photos/seed/estee1/400/400" }
+    ],
+    "createTime": "2025-06-15 08:30:00",
+    "paymentTime": "2025-06-15 08:33:00",
+    "deliveryTime": "2025-06-16 09:00:00",
+    "confirmTime": "2025-06-19 10:00:00"
+  }
+]

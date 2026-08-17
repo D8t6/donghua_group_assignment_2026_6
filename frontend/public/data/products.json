@@ -1,0 +1,350 @@
+[
+  {
+    "id": 10001,
+    "name": "华为 Mate 60 Pro",
+    "description": "华为 Mate 60 Pro 搭载麒麟9000S芯片，支持卫星通话，超可靠玄武架构，5000万超感知影像系统",
+    "brand": "华为",
+    "categoryId": 111,
+    "sellerId": 3001,
+    "mainImage": "/images/products/p10001.jpg",
+    "images": [
+      "/images/products/p10001_1.jpg",
+      "/images/products/p10001_2.jpg"
+    ],
+    "tags": [
+      "卫星通话",
+      "昆仑玻璃",
+      "鸿蒙系统"
+    ],
+    "sales": 25800,
+    "rating": 4.8,
+    "isHot": true,
+    "isNew": true,
+    "isSeckill": false,
+    "createTime": "2025-01-15 10:00:00"
+  },
+  {
+    "id": 10002,
+    "name": "华为 P60 Pro",
+    "description": "超聚光影像旗舰，夜拍能力卓越，搭载HarmonyOS 3.1系统，支持双向北斗卫星消息",
+    "brand": "华为",
+    "categoryId": 111,
+    "sellerId": 3001,
+    "mainImage": "/images/products/p10002.jpg",
+    "images": [
+      "/images/products/p10002_1.jpg",
+      "/images/products/p10002_2.jpg"
+    ],
+    "tags": [
+      "超聚光影像",
+      "北斗卫星",
+      "骁龙芯片"
+    ],
+    "sales": 18500,
+    "rating": 4.7,
+    "isHot": true,
+    "isNew": false,
+    "isSeckill": false,
+    "createTime": "2024-09-10 10:00:00"
+  },
+  {
+    "id": 10003,
+    "name": "小米14 Ultra",
+    "description": "骁龙8Gen3旗舰芯片，徕卡光学Summilux镜头，大师人像，双向卫星通信",
+    "brand": "小米",
+    "categoryId": 112,
+    "sellerId": 3001,
+    "mainImage": "/images/products/p10003.jpg",
+    "images": [
+      "/images/products/p10003_1.jpg",
+      "/images/products/p10003_2.jpg"
+    ],
+    "tags": [
+      "骁龙8Gen3",
+      "徕卡影像",
+      "卫星通信"
+    ],
+    "sales": 32000,
+    "rating": 4.9,
+    "isHot": true,
+    "isNew": true,
+    "isSeckill": true,
+    "createTime": "2025-02-22 10:00:00"
+  },
+  {
+    "id": 10004,
+    "name": "iPhone 15 Pro Max",
+    "description": "A17 Pro芯片，钛金属设计，4800万像素主摄，支持USB-C接口",
+    "brand": "苹果",
+    "categoryId": 113,
+    "sellerId": 3002,
+    "mainImage": "/images/products/p10004.jpg",
+    "images": [
+      "/images/products/p10004_1.jpg",
+      "/images/products/p10004_2.jpg"
+    ],
+    "tags": [
+      "A17 Pro",
+      "钛金属",
+      "USB-C"
+    ],
+    "sales": 45600,
+    "rating": 4.8,
+    "isHot": true,
+    "isNew": false,
+    "isSeckill": false,
+    "createTime": "2024-09-12 10:00:00"
+  },
+  {
+    "id": 10005,
+    "name": "OPPO Find X7 Ultra",
+    "description": "双潜望四摄，哈苏影像加持，骁龙8Gen3旗舰性能，5000mAh大电池",
+    "brand": "OPPO",
+    "categoryId": 114,
+    "sellerId": 3001,
+    "mainImage": "/images/products/p10005.jpg",
+    "images": [
+      "/images/products/p10005_1.jpg",
+      "/images/products/p10005_2.jpg"
+    ],
+    "tags": [
+      "哈苏影像",
+      "双潜望",
+      "骁龙8Gen3"
+    ],
+    "sales": 12300,
+    "rating": 4.6,
+    "isHot": false,
+    "isNew": true,
+    "isSeckill": false,
+    "createTime": "2025-01-08 10:00:00"
+  },
+  {
+    "id": 10006,
+    "name": "vivo X100 Pro",
+    "description": "蔡司APO超级长焦，天玑9300芯片，蓝海电池，OriginOS 4系统",
+    "brand": "vivo",
+    "categoryId": 115,
+    "sellerId": 3001,
+    "mainImage": "/images/products/p10006.jpg",
+    "images": [
+      "/images/products/p10006_1.jpg",
+      "/images/products/p10006_2.jpg"
+    ],
+    "tags": [
+      "蔡司影像",
+      "天玑9300",
+      "蓝海电池"
+    ],
+    "sales": 9800,
+    "rating": 4.7,
+    "isHot": false,
+    "isNew": false,
+    "isSeckill": false,
+    "createTime": "2024-11-12 10:00:00"
+  },
+  {
+    "id": 20001,
+    "name": "MacBook Pro 14英寸 M3 Pro",
+    "description": "Apple M3 Pro芯片，18GB内存，512GB存储，Liquid Retina XDR显示屏",
+    "brand": "苹果",
+    "categoryId": 121,
+    "sellerId": 3002,
+    "mainImage": "/images/products/p20001.jpg",
+    "images": [
+      "/images/products/p20001_1.jpg",
+      "/images/products/p20001_2.jpg"
+    ],
+    "tags": [
+      "M3 Pro",
+      "Liquid Retina",
+      "18小时续航"
+    ],
+    "sales": 18900,
+    "rating": 4.9,
+    "isHot": true,
+    "isNew": false,
+    "isSeckill": false,
+    "createTime": "2024-10-30 10:00:00"
+  },
+  {
+    "id": 20002,
+    "name": "联想 ThinkPad X1 Carbon Gen 11",
+    "description": "第13代英特尔酷睿i7，14英寸2.8K OLED屏，轻至1.12kg，商务旗舰",
+    "brand": "联想",
+    "categoryId": 121,
+    "sellerId": 3001,
+    "mainImage": "/images/products/p20002.jpg",
+    "images": [],
+    "tags": [
+      "商务旗舰",
+      "OLED屏",
+      "超轻薄"
+    ],
+    "sales": 7600,
+    "rating": 4.6,
+    "isHot": false,
+    "isNew": false,
+    "isSeckill": false,
+    "createTime": "2024-08-15 10:00:00"
+  },
+  {
+    "id": 20003,
+    "name": "iPad Pro 12.9英寸 M2芯片",
+    "description": "M2芯片，12.9英寸Liquid Retina XDR屏，支持Apple Pencil悬浮感知",
+    "brand": "苹果",
+    "categoryId": 123,
+    "sellerId": 3002,
+    "mainImage": "/images/products/p20003.jpg",
+    "images": [
+      "/images/products/p20003_1.jpg",
+      "/images/products/p20003_2.jpg"
+    ],
+    "tags": [
+      "M2芯片",
+      "XDR屏",
+      "Apple Pencil"
+    ],
+    "sales": 21500,
+    "rating": 4.8,
+    "isHot": true,
+    "isNew": false,
+    "isSeckill": true,
+    "createTime": "2024-07-20 10:00:00"
+  },
+  {
+    "id": 30001,
+    "name": "索尼 A7M4 全画幅微单",
+    "description": "3300万像素全画幅Exmor R传感器，支持4K 60p视频录制，AI自动对焦",
+    "brand": "索尼",
+    "categoryId": 131,
+    "sellerId": 3001,
+    "mainImage": "/images/products/p30001.jpg",
+    "images": [
+      "/images/products/p30001_1.jpg",
+      "/images/products/p30001_2.jpg"
+    ],
+    "tags": [
+      "全画幅",
+      "4K 60p",
+      "AI对焦"
+    ],
+    "sales": 5600,
+    "rating": 4.7,
+    "isHot": false,
+    "isNew": false,
+    "isSeckill": false,
+    "createTime": "2024-06-01 10:00:00"
+  },
+  {
+    "id": 40001,
+    "name": "海尔 501L 全空间保鲜冰箱",
+    "description": "501L大容量，全空间保鲜科技，阻氧干湿分储，一级变频",
+    "brand": "海尔",
+    "categoryId": 211,
+    "sellerId": 3001,
+    "mainImage": "/images/products/p40001.jpg",
+    "images": [
+      "/images/products/p40001_1.jpg"
+    ],
+    "tags": [
+      "全空间保鲜",
+      "501L",
+      "一级变频"
+    ],
+    "sales": 3200,
+    "rating": 4.8,
+    "isHot": false,
+    "isNew": true,
+    "isSeckill": false,
+    "createTime": "2025-03-01 10:00:00"
+  },
+  {
+    "id": 40002,
+    "name": "美的 全自动滚筒洗衣机",
+    "description": "10KG大容量，变频静音，智能投放，高温除菌除螨",
+    "brand": "美的",
+    "categoryId": 212,
+    "sellerId": 3001,
+    "mainImage": "/images/products/p40002.jpg",
+    "images": [
+      "/images/products/p40002_1.jpg"
+    ],
+    "tags": [
+      "10KG",
+      "变频静音",
+      "高温除菌"
+    ],
+    "sales": 4500,
+    "rating": 4.6,
+    "isHot": false,
+    "isNew": false,
+    "isSeckill": true,
+    "createTime": "2024-10-01 10:00:00"
+  },
+  {
+    "id": 50001,
+    "name": "Nike Air Force 1 经典运动鞋",
+    "description": "经典AF1鞋型，纯白配色，皮革鞋面，Air缓震技术",
+    "brand": "Nike",
+    "categoryId": 312,
+    "sellerId": 3001,
+    "mainImage": "/images/products/p50001.jpg",
+    "images": [],
+    "tags": [
+      "经典款",
+      "Air缓震",
+      "百搭"
+    ],
+    "sales": 12800,
+    "rating": 4.7,
+    "isHot": true,
+    "isNew": false,
+    "isSeckill": false,
+    "createTime": "2024-05-10 10:00:00"
+  },
+  {
+    "id": 50002,
+    "name": "雅诗兰黛 小棕瓶精华液 50ml",
+    "description": "第七代小棕瓶精华，夜间修护，抗皱紧致，提升肌肤光泽",
+    "brand": "雅诗兰黛",
+    "categoryId": 331,
+    "sellerId": 3001,
+    "mainImage": "/images/products/p50002.jpg",
+    "images": [],
+    "tags": [
+      "修护精华",
+      "抗皱",
+      "明星单品"
+    ],
+    "sales": 35000,
+    "rating": 4.9,
+    "isHot": true,
+    "isNew": false,
+    "isSeckill": true,
+    "createTime": "2024-04-15 10:00:00"
+  },
+  {
+    "id": 60001,
+    "name": "三只松鼠 坚果大礼包 1.2kg",
+    "description": "夏威夷果、腰果、巴旦木等10种坚果混合，每日坚果健康零食",
+    "brand": "三只松鼠",
+    "categoryId": 411,
+    "sellerId": 3001,
+    "mainImage": "/images/products/p60001.jpg",
+    "images": [
+      "/images/products/p60001_1.jpg"
+    ],
+    "tags": [
+      "坚果礼包",
+      "健康零食",
+      "年货"
+    ],
+    "sales": 52000,
+    "rating": 4.6,
+    "isHot": false,
+    "isNew": false,
+    "isSeckill": false,
+    "createTime": "2024-12-01 10:00:00"
+  }
+]

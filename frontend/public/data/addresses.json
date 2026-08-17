@@ -1,0 +1,5 @@
+[
+  { "id": 1, "userId": 1001, "name": "张三", "phone": "13800138001", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园南区A座1201", "isDefault": true },
+  { "id": 2, "userId": 1001, "name": "张三", "phone": "13800138001", "province": "北京市", "city": "北京市", "district": "海淀区", "detail": "中关村大街1号院3号楼502", "isDefault": false },
+  { "id": 3, "userId": 1002, "name": "李四", "phone": "13800138002", "province": "浙江省", "city": "杭州市", "district": "西湖区", "detail": "文三路478号华星科技大厦1508", "isDefault": true }
+]

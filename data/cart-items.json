@@ -1,0 +1,7 @@
+[
+  { "id": 1, "userId": 1001, "productId": 10001, "skuId": 1000101, "productName": "华为 Mate 60 Pro", "spec": "雅丹黑 12+256GB", "price": 6999, "quantity": 1, "image": "https://picsum.photos/seed/huawei1/400/400", "selected": true },
+  { "id": 2, "userId": 1001, "productId": 50002, "skuId": 5000201, "productName": "雅诗兰黛 小棕瓶精华液 50ml", "spec": "50ml 经典款", "price": 899, "quantity": 1, "image": "https://picsum.photos/seed/estee1/400/400", "selected": true },
+  { "id": 3, "userId": 1001, "productId": 60001, "skuId": 6000101, "productName": "三只松鼠 坚果大礼包 1.2kg", "spec": "1.2kg 混合坚果", "price": 99, "quantity": 2, "image": "https://picsum.photos/seed/nuts1/400/400", "selected": false },
+  { "id": 4, "userId": 1002, "productId": 20003, "skuId": 2000301, "productName": "iPad Pro 12.9英寸 M2芯片", "spec": "银色 128GB", "price": 6499, "quantity": 1, "image": "https://picsum.photos/seed/ipad1/400/400", "selected": true },
+  { "id": 5, "userId": 1002, "productId": 10004, "skuId": 1000401, "productName": "iPhone 15 Pro Max", "spec": "原色钛金属 256GB", "price": 8999, "quantity": 1, "image": "https://picsum.photos/seed/iphone1/400/400", "selected": false }
+]

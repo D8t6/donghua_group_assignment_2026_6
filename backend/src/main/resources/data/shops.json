@@ -1,0 +1,20 @@
+[
+  {
+    "id": 3001,
+    "sellerId": 3001,
+    "shopName": "华为官方旗舰店",
+    "logo": "https://picsum.photos/seed/shop1/200/200",
+    "description": "华为官方授权店铺，正品行货，全国联保，假一赔十。",
+    "status": 1,
+    "createTime": "2024-06-01 10:00:00"
+  },
+  {
+    "id": 3002,
+    "sellerId": 3002,
+    "shopName": "Apple产品专营店",
+    "logo": "https://picsum.photos/seed/shop2/200/200",
+    "description": "Apple 全系产品专营，现货发售，支持分期与以旧换新。",
+    "status": 1,
+    "createTime": "2024-06-01 10:00:00"
+  }
+]
