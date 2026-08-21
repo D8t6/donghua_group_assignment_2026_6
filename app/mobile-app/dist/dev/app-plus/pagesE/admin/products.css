@@ -1,0 +1,326 @@
+.navbar[data-v-e328f602] {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 999;
+  background-color: #FFFFFF;
+}
+.navbar-content[data-v-e328f602] {
+  display: flex;
+  align-items: center;
+  height: 44px;
+  padding: 0 0.5rem;
+}
+.navbar-back[data-v-e328f602] {
+  width: 2.5rem;
+  height: 2.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.back-icon[data-v-e328f602] {
+  font-size: 1.5rem;
+  color: #222222;
+  font-weight: bold;
+}
+.navbar-title[data-v-e328f602] {
+  flex: 1;
+  text-align: center;
+}
+.title-text[data-v-e328f602] {
+  font-size: 1.0625rem;
+  font-weight: 600;
+  color: #222222;
+}
+.navbar-right[data-v-e328f602] {
+  width: 2.5rem;
+}
+.loading-container[data-v-dc1fdd3e] {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 1.25rem;
+}
+.loading-spinner[data-v-dc1fdd3e] {
+  display: flex;
+  gap: 0.375rem;
+}
+.spinner-dot[data-v-dc1fdd3e] {
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background-color: #E1251B;
+  animation: bounce-dc1fdd3e 1.4s infinite ease-in-out both;
+}
+.spinner-dot[data-v-dc1fdd3e]:nth-child(1) {
+  animation-delay: -0.32s;
+}
+.spinner-dot[data-v-dc1fdd3e]:nth-child(2) {
+  animation-delay: -0.16s;
+}
+.spinner-dot[data-v-dc1fdd3e]:nth-child(3) {
+  animation-delay: 0s;
+}
+@keyframes bounce-dc1fdd3e {
+0%, 80%, 100% {
+    transform: scale(0);
+}
+40% {
+    transform: scale(1);
+}
+}
+.loading-text[data-v-dc1fdd3e] {
+  margin-top: 0.5rem;
+  font-size: 0.75rem;
+  color: #999999;
+}
+.empty-container[data-v-37d761b5] {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 3.75rem 1.25rem;
+}
+.empty-icon[data-v-37d761b5] {
+  width: 7.5rem;
+  height: 7.5rem;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.empty-emoji[data-v-37d761b5] {
+  font-size: 3.75rem;
+}
+.empty-text[data-v-37d761b5] {
+  font-size: 0.875rem;
+  color: #999999;
+}
+.empty-action[data-v-37d761b5] {
+  margin-top: 1rem;
+  padding: 0.5rem 1.5rem;
+  border-radius: 31.21875rem;
+  background: linear-gradient(135deg, #E1251B, #FF6A00);
+}
+.empty-action-text[data-v-37d761b5] {
+  font-size: 0.875rem;
+  color: #FFFFFF;
+}
+.search-bar[data-v-291f2c8f] {
+  display: flex;
+  align-items: center;
+  padding: 0.5rem 0.75rem;
+  background-color: #FFFFFF;
+}
+.search-input-wrapper[data-v-291f2c8f] {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  height: 2.25rem;
+  padding: 0 0.75rem;
+  background-color: #F5F5F5;
+  border-radius: 31.21875rem;
+}
+.search-icon[data-v-291f2c8f] {
+  font-size: 0.875rem;
+  margin-right: 0.375rem;
+}
+.search-input[data-v-291f2c8f] {
+  flex: 1;
+  font-size: 0.875rem;
+  color: #222222;
+}
+.clear-icon[data-v-291f2c8f] {
+  font-size: 0.75rem;
+  color: #999999;
+  padding: 0.25rem;
+}
+.search-action[data-v-291f2c8f] {
+  margin-left: 0.5rem;
+}
+.action-text[data-v-291f2c8f] {
+  font-size: 0.875rem;
+  color: #E1251B;
+}
+.admin-products-page[data-v-683cf249] {
+  min-height: 100vh;
+  background: #F5F5F5;
+}
+
+/* ========== 筛选区 ========== */
+.filter-section[data-v-683cf249] {
+  background: #FFFFFF;
+  padding-bottom: 0.5rem;
+}
+.search-row[data-v-683cf249] {
+  padding: 0.5rem 1rem;
+}
+.category-scroll[data-v-683cf249] {
+  white-space: nowrap;
+  padding: 0 1rem;
+}
+.category-list[data-v-683cf249] {
+  display: inline-flex;
+  gap: 0.5rem;
+  padding: 0.25rem 0;
+}
+.category-tag[data-v-683cf249] {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.25rem 0.75rem;
+  border-radius: 31.21875rem;
+  background: #F5F5F5;
+  transition: all 0.2s ease;
+}
+.category-tag.active[data-v-683cf249] {
+  background: #E1251B;
+}
+.category-tag.active .category-tag-text[data-v-683cf249] {
+  color: #FFFFFF;
+}
+.category-tag-text[data-v-683cf249] {
+  font-size: 0.75rem;
+  color: #666666;
+  white-space: nowrap;
+}
+
+/* ========== 列表滚动区 ========== */
+.product-scroll[data-v-683cf249] {
+  height: calc(100vh - 10rem);
+  padding: 0.5rem;
+}
+.state-box[data-v-683cf249] {
+  padding: 3.75rem 0;
+}
+
+/* ========== 商品卡片 ========== */
+.product-list[data-v-683cf249] {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.product-card[data-v-683cf249] {
+  display: flex;
+  background: #FFFFFF;
+  border-radius: 0.375rem;
+  padding: 0.75rem;
+  box-shadow: 0 0.0625rem 0.25rem rgba(0, 0, 0, 0.06);
+}
+.card-left[data-v-683cf249] {
+  flex-shrink: 0;
+  margin-right: 0.75rem;
+}
+.product-img[data-v-683cf249] {
+  width: 5rem;
+  height: 5rem;
+  border-radius: 0.25rem;
+  background: #F5F5F5;
+}
+.card-right[data-v-683cf249] {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-width: 0;
+}
+
+/* 顶部：名称 + 状态 */
+.info-top[data-v-683cf249] {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+.product-name[data-v-683cf249] {
+  flex: 1;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #222222;
+  line-height: 1.4;
+}
+.status-badge[data-v-683cf249] {
+  flex-shrink: 0;
+  padding: 0.125rem 0.25rem;
+  border-radius: 0.125rem;
+  font-size: 0.625rem;
+}
+.status-badge.on[data-v-683cf249] {
+  background: rgba(225, 37, 27, 0.1);
+}
+.status-badge.on .status-badge-text[data-v-683cf249] {
+  color: #E1251B;
+}
+.status-badge.off[data-v-683cf249] {
+  background: rgba(153, 153, 153, 0.15);
+}
+.status-badge.off .status-badge-text[data-v-683cf249] {
+  color: #999999;
+}
+.status-badge-text[data-v-683cf249] {
+  font-size: 0.625rem;
+  font-weight: 500;
+}
+
+/* 中部：价格 + 库存 */
+.info-mid[data-v-683cf249] {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 0.25rem;
+}
+.price-row[data-v-683cf249] {
+  display: flex;
+  align-items: baseline;
+}
+.price-symbol[data-v-683cf249] {
+  font-size: 0.75rem;
+  color: #E1251B;
+  font-weight: 700;
+}
+.price-value[data-v-683cf249] {
+  font-size: 1.125rem;
+  color: #E1251B;
+  font-weight: 700;
+}
+.original-price[data-v-683cf249] {
+  margin-left: 0.25rem;
+  font-size: 0.75rem;
+  color: #999999;
+  text-decoration: line-through;
+}
+.stock-text[data-v-683cf249] {
+  font-size: 0.75rem;
+  color: #999999;
+}
+
+/* 底部：操作按钮 */
+.info-bottom[data-v-683cf249] {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+.action-btn[data-v-683cf249] {
+  padding: 0.25rem 0.75rem;
+  border-radius: 0.25rem;
+  transition: opacity 0.2s;
+}
+.edit-btn[data-v-683cf249] {
+  background: rgba(225, 37, 27, 0.08);
+}
+.edit-btn .action-btn-text[data-v-683cf249] {
+  color: #E1251B;
+}
+.delete-btn[data-v-683cf249] {
+  background: rgba(153, 153, 153, 0.12);
+}
+.delete-btn .action-btn-text[data-v-683cf249] {
+  color: #999999;
+}
+.action-btn-text[data-v-683cf249] {
+  font-size: 0.75rem;
+  font-weight: 500;
+}

@@ -5,6 +5,7 @@
     "versionName" : "1.0.0",
     "versionCode" : "100",
     "transformPx" : false,
+    "vueVersion" : "3",
     /* ======= App-plus（原生 App 打包核心配置） ======= */
     "app-plus" : {
         "usingComponents" : true,

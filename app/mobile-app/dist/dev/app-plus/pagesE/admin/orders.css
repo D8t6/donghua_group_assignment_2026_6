@@ -1,0 +1,324 @@
+.navbar[data-v-e328f602] {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 999;
+  background-color: #FFFFFF;
+}
+.navbar-content[data-v-e328f602] {
+  display: flex;
+  align-items: center;
+  height: 44px;
+  padding: 0 0.5rem;
+}
+.navbar-back[data-v-e328f602] {
+  width: 2.5rem;
+  height: 2.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.back-icon[data-v-e328f602] {
+  font-size: 1.5rem;
+  color: #222222;
+  font-weight: bold;
+}
+.navbar-title[data-v-e328f602] {
+  flex: 1;
+  text-align: center;
+}
+.title-text[data-v-e328f602] {
+  font-size: 1.0625rem;
+  font-weight: 600;
+  color: #222222;
+}
+.navbar-right[data-v-e328f602] {
+  width: 2.5rem;
+}
+.loading-container[data-v-dc1fdd3e] {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 1.25rem;
+}
+.loading-spinner[data-v-dc1fdd3e] {
+  display: flex;
+  gap: 0.375rem;
+}
+.spinner-dot[data-v-dc1fdd3e] {
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background-color: #E1251B;
+  animation: bounce-dc1fdd3e 1.4s infinite ease-in-out both;
+}
+.spinner-dot[data-v-dc1fdd3e]:nth-child(1) {
+  animation-delay: -0.32s;
+}
+.spinner-dot[data-v-dc1fdd3e]:nth-child(2) {
+  animation-delay: -0.16s;
+}
+.spinner-dot[data-v-dc1fdd3e]:nth-child(3) {
+  animation-delay: 0s;
+}
+@keyframes bounce-dc1fdd3e {
+0%, 80%, 100% {
+    transform: scale(0);
+}
+40% {
+    transform: scale(1);
+}
+}
+.loading-text[data-v-dc1fdd3e] {
+  margin-top: 0.5rem;
+  font-size: 0.75rem;
+  color: #999999;
+}
+.empty-container[data-v-37d761b5] {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 3.75rem 1.25rem;
+}
+.empty-icon[data-v-37d761b5] {
+  width: 7.5rem;
+  height: 7.5rem;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.empty-emoji[data-v-37d761b5] {
+  font-size: 3.75rem;
+}
+.empty-text[data-v-37d761b5] {
+  font-size: 0.875rem;
+  color: #999999;
+}
+.empty-action[data-v-37d761b5] {
+  margin-top: 1rem;
+  padding: 0.5rem 1.5rem;
+  border-radius: 31.21875rem;
+  background: linear-gradient(135deg, #E1251B, #FF6A00);
+}
+.empty-action-text[data-v-37d761b5] {
+  font-size: 0.875rem;
+  color: #FFFFFF;
+}
+.admin-orders-page[data-v-396b2c40] {
+  min-height: 100vh;
+  background: #F5F5F5;
+}
+
+/* ========== 状态选项卡 ========== */
+.tab-section[data-v-396b2c40] {
+  background: #FFFFFF;
+  border-bottom: 0.03125rem solid #EEEEEE;
+}
+.tab-scroll[data-v-396b2c40] {
+  white-space: nowrap;
+}
+.tab-list[data-v-396b2c40] {
+  display: inline-flex;
+  padding: 0 1rem;
+}
+.tab-item[data-v-396b2c40] {
+  position: relative;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0.75rem 1rem;
+  transition: color 0.2s;
+}
+.tab-item.active .tab-text[data-v-396b2c40] {
+  color: #E1251B;
+  font-weight: 700;
+}
+.tab-text[data-v-396b2c40] {
+  font-size: 0.875rem;
+  color: #666666;
+  white-space: nowrap;
+}
+.tab-indicator[data-v-396b2c40] {
+  position: absolute;
+  bottom: 0.125rem;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 1.25rem;
+  height: 0.1875rem;
+  border-radius: 31.21875rem;
+  background: linear-gradient(135deg, #E1251B, #FF6A00);
+}
+
+/* ========== 订单列表 ========== */
+.order-scroll[data-v-396b2c40] {
+  height: calc(100vh - 8.125rem);
+  padding: 0.5rem;
+}
+.state-box[data-v-396b2c40] {
+  padding: 3.75rem 0;
+}
+.order-list[data-v-396b2c40] {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+/* ========== 订单卡片 ========== */
+.order-card[data-v-396b2c40] {
+  background: #FFFFFF;
+  border-radius: 0.375rem;
+  padding: 0.75rem;
+  box-shadow: 0 0.0625rem 0.25rem rgba(0, 0, 0, 0.06);
+}
+
+/* 卡片头部 */
+.card-header[data-v-396b2c40] {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 0.5rem;
+  border-bottom: 0.03125rem solid #EEEEEE;
+}
+.order-no[data-v-396b2c40] {
+  font-size: 0.75rem;
+  color: #666666;
+}
+.order-status[data-v-396b2c40] {
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+/* 状态颜色 */
+.status-pending_payment[data-v-396b2c40] {
+  color: #FF6A00;
+}
+.status-pending_ship[data-v-396b2c40] {
+  color: #E1251B;
+}
+.status-pending_receipt[data-v-396b2c40] {
+  color: #1890FF;
+}
+.status-completed[data-v-396b2c40] {
+  color: #00B578;
+}
+.status-cancelled[data-v-396b2c40] {
+  color: #999999;
+}
+
+/* 商品明细 */
+.card-items[data-v-396b2c40] {
+  padding: 0.5rem 0;
+}
+.order-item[data-v-396b2c40] {
+  display: flex;
+  align-items: center;
+  padding: 0.25rem 0;
+}
+.order-item + .order-item[data-v-396b2c40] {
+  border-top: 0.03125rem solid #EEEEEE;
+}
+.item-img[data-v-396b2c40] {
+  width: 3.125rem;
+  height: 3.125rem;
+  border-radius: 0.25rem;
+  background: #F5F5F5;
+  flex-shrink: 0;
+  margin-right: 0.5rem;
+}
+.item-info[data-v-396b2c40] {
+  flex: 1;
+  min-width: 0;
+}
+.item-name[data-v-396b2c40] {
+  font-size: 0.875rem;
+  color: #222222;
+  line-height: 1.4;
+}
+.item-spec[data-v-396b2c40] {
+  display: block;
+  margin-top: 0.25rem;
+  font-size: 0.75rem;
+  color: #999999;
+}
+.item-right[data-v-396b2c40] {
+  flex-shrink: 0;
+  text-align: right;
+  margin-left: 0.5rem;
+}
+.item-price[data-v-396b2c40] {
+  display: block;
+  font-size: 0.875rem;
+  color: #222222;
+  font-weight: 500;
+}
+.item-qty[data-v-396b2c40] {
+  display: block;
+  font-size: 0.75rem;
+  color: #999999;
+  margin-top: 0.125rem;
+}
+
+/* 卡片底部 */
+.card-footer[data-v-396b2c40] {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  padding-top: 0.5rem;
+  border-top: 0.03125rem solid #EEEEEE;
+}
+.footer-info[data-v-396b2c40] {
+  display: flex;
+  flex-direction: column;
+  gap: 0.125rem;
+}
+.buyer-text[data-v-396b2c40] {
+  font-size: 0.75rem;
+  color: #666666;
+}
+.pay-time[data-v-396b2c40] {
+  font-size: 0.625rem;
+  color: #999999;
+}
+.total-text[data-v-396b2c40] {
+  font-size: 0.75rem;
+  color: #222222;
+}
+.total-price[data-v-396b2c40] {
+  color: #E1251B;
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+/* 操作按钮区 */
+.card-actions[data-v-396b2c40] {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5rem;
+  padding-top: 0.75rem;
+  margin-top: 0.5rem;
+  border-top: 0.03125rem solid #EEEEEE;
+}
+.action-btn[data-v-396b2c40] {
+  padding: 0.25rem 0.75rem;
+  border-radius: 0.25rem;
+}
+.ship-btn[data-v-396b2c40] {
+  background: #E1251B;
+}
+.ship-btn .action-btn-text[data-v-396b2c40] {
+  color: #FFFFFF;
+}
+.cancel-btn[data-v-396b2c40] {
+  background: rgba(153, 153, 153, 0.12);
+}
+.cancel-btn .action-btn-text[data-v-396b2c40] {
+  color: #999999;
+}
+.action-btn-text[data-v-396b2c40] {
+  font-size: 0.75rem;
+  font-weight: 500;
+}

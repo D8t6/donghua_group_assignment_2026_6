@@ -1,0 +1,105 @@
+.empty-container[data-v-37d761b5] {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 3.75rem 1.25rem;
+}
+.empty-icon[data-v-37d761b5] {
+  width: 7.5rem;
+  height: 7.5rem;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.empty-emoji[data-v-37d761b5] {
+  font-size: 3.75rem;
+}
+.empty-text[data-v-37d761b5] {
+  font-size: 0.875rem;
+  color: #999999;
+}
+.empty-action[data-v-37d761b5] {
+  margin-top: 1rem;
+  padding: 0.5rem 1.5rem;
+  border-radius: 31.21875rem;
+  background: linear-gradient(135deg, #E1251B, #FF6A00);
+}
+.empty-action-text[data-v-37d761b5] {
+  font-size: 0.875rem;
+  color: #FFFFFF;
+}
+.address-card[data-v-032bfe9b] {
+  display: flex;
+  align-items: center;
+  padding: 0.75rem;
+  background: #FFFFFF;
+  border-radius: 0.375rem;
+  margin-bottom: 0.5rem;
+}
+.address-card.active[data-v-032bfe9b] {
+  border: 0.0625rem solid #E1251B;
+}
+.address-info[data-v-032bfe9b] {
+  flex: 1;
+}
+.address-header[data-v-032bfe9b] {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.375rem;
+}
+.address-name[data-v-032bfe9b] {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: #222222;
+}
+.address-phone[data-v-032bfe9b] {
+  font-size: 0.8125rem;
+  color: #666666;
+}
+.default-tag[data-v-032bfe9b] {
+  font-size: 0.625rem;
+  color: #E1251B;
+  border: 0.03125rem solid #E1251B;
+  border-radius: 0.125rem;
+  padding: 0.0625rem 0.25rem;
+}
+.address-detail[data-v-032bfe9b] {
+  font-size: 0.8125rem;
+  color: #666666;
+  line-height: 1.4;
+}
+.address-edit[data-v-032bfe9b] {
+  padding: 0.5rem;
+}
+.edit-icon[data-v-032bfe9b] {
+  font-size: 1rem;
+  color: #999999;
+}
+.address-list-page[data-v-279abf6b] {
+  min-height: 100vh;
+  background: #F5F5F5;
+  padding-bottom: 3.75rem;
+}
+.address-scroll[data-v-279abf6b] {
+  height: calc(100vh - 3.75rem);
+  padding: 0.5rem;
+}
+.empty[data-v-279abf6b] {
+  padding: 3.75rem 0;
+}
+.add-btn[data-v-279abf6b] {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 3.125rem;
+  background: #E1251B;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.9375rem;
+  color: #FFFFFF;
+}
