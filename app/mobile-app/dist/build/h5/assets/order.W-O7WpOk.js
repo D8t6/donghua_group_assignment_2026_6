@@ -1,0 +1,1 @@
+import{T as r}from"./index-3mIUx4yE.js";function t(t){return r.post("/order/create",t)}function e(){return r.get("/order/list")}function n(t){return r.get(`/order/${t}`)}function o(t){return r.post("/payment/pay",t)}export{e as a,t as c,n as g,o as p};

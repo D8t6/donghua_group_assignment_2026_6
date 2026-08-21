@@ -1,0 +1,114 @@
+{
+    "name" : "Shopper电商",
+    "appid" : "__UNI__3D45D5E",
+    "description" : "Shopper 电商平台移动端 — 商品浏览、购物车、订单、三端登录",
+    "versionName" : "1.0.0",
+    "versionCode" : "100",
+    "transformPx" : false,
+    /* ======= App-plus（原生 App 打包核心配置） ======= */
+    "app-plus" : {
+        "usingComponents" : true,
+        "nvueStyleCompiler" : "uni-app",
+        "compilerVersion" : 3,
+        "splashscreen" : {
+            "alwaysShowBeforeRender" : true,
+            "waiting" : true,
+            "autoclose" : true,
+            "delay" : 0
+        },
+        "modules" : {
+            "OAuth" : {},
+            "Share" : {},
+            "Push" : {}
+        },
+        /* 生物认证 */
+        "distribute" : {
+            "ios" : {
+                "dSYMs" : false
+            }
+        },
+        /* 启动页配置 */
+        "launch_featured" : {
+            "styles" : {
+                "navigationBar" : {
+                    "titleText" : "Shopper电商",
+                    "titleColor" : "#FFFFFF",
+                    "backgroundColor" : "#E1251B",
+                    "buttons" : []
+                },
+                "navigationBarClear" : {
+                    "color" : "#FFFFFF",
+                    "background" : "#E1251B"
+                }
+            }
+        },
+        /* 屏幕方向 */
+        "screenOrientation" : [ "portrait-primary", "portrait-secondary" ],
+        /* 返回手势 */
+        "popGesture" : "close",
+        /* 软键盘 */
+        "softinputNavBar" : "auto",
+        "softinputMode" : "adjustResize",
+        /* 安全区域适配 */
+        "safearea" : {
+            "background" : "#F5F5F5",
+            "backgroundDark" : "#1A1A1A",
+            "bottom" : {
+                "offset" : "auto"
+            },
+            "top" : {
+                "offset" : "auto"
+            }
+        },
+        /* 状态栏 */
+        "statusbar" : {
+            "immersed" : "supportedDevice",
+            "style" : "light",
+            "background" : "#E1251B",
+            "backgroundDark" : "#1A1A1A"
+        },
+        /* 下拉刷新控制 */
+        "pullToRefresh" : {
+            "support" : false,
+            "color" : "#E1251B",
+            "style" : "circle"
+        },
+        /* 调试面板（release 时自动关闭） */
+        "debugger" : false
+    },
+    /* ======= 微信小程序 ======= */
+    "mp-weixin" : {
+        "appid" : "",
+        "setting" : {
+            "urlCheck" : false,
+            "es6" : true,
+            "postcss" : true,
+            "minified" : true
+        },
+        "usingComponents" : true,
+        "optimization" : {
+            "subPackages" : true
+        }
+    },
+    /* ======= H5 ======= */
+    "h5" : {
+        "title" : "Shopper电商",
+        "router" : {
+            "mode" : "history"
+        },
+        "devServer" : {
+            "port" : 5174,
+            "proxy" : {
+                "/api" : {
+                    "target" : "http://localhost:8080",
+                    "changeOrigin" : true
+                }
+            }
+        },
+        "optimization" : {
+            "treeShaking" : {
+                "enable" : true
+            }
+        }
+    }
+}

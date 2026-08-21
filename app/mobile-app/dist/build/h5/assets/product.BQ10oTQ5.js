@@ -1,0 +1,1 @@
+import{T as t}from"./index-3mIUx4yE.js";function r(){return t.get("/product/hot")}function n(){return t.get("/product/new")}function e(){return t.get("/product/seckill")}function u(r){return t.get("/product/list",r)}function o(r){return t.get(`/product/${r}`)}function c(r){return t.get("/product/search",{keyword:r})}export{e as a,n as b,r as c,o as d,u as g,c as s};

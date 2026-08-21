@@ -1,0 +1,302 @@
+{
+  "pages": [
+    {
+      "path": "pages/home/home",
+      "style": {
+        "navigationBarTitleText": "Shopper",
+        "navigationStyle": "custom",
+        "enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "pages/category/category",
+      "style": {
+        "navigationBarTitleText": "分类",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/cart/cart",
+      "style": {
+        "navigationBarTitleText": "购物车",
+        "navigationStyle": "custom",
+        "enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "pages/user/user",
+      "style": {
+        "navigationBarTitleText": "我的",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/login/login",
+      "style": {
+        "navigationBarTitleText": "登录",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/register/register",
+      "style": {
+        "navigationBarTitleText": "注册",
+        "navigationStyle": "custom"
+      }
+    }
+  ],
+
+  "subPackages": [
+    {
+      "root": "pagesA",
+      "pages": [
+        {
+          "path": "product/list",
+          "style": {
+            "navigationBarTitleText": "商品列表",
+            "enablePullDownRefresh": true
+          }
+        },
+        {
+          "path": "product/detail",
+          "style": {
+            "navigationBarTitleText": "商品详情",
+            "navigationStyle": "custom",
+            "enablePullDownRefresh": false
+          }
+        },
+        {
+          "path": "product/search",
+          "style": {
+            "navigationBarTitleText": "搜索",
+            "navigationStyle": "custom"
+          }
+        }
+      ]
+    },
+    {
+      "root": "pagesB",
+      "pages": [
+        {
+          "path": "order/confirm",
+          "style": {
+            "navigationBarTitleText": "确认订单"
+          }
+        },
+        {
+          "path": "order/pay",
+          "style": {
+            "navigationBarTitleText": "确认支付",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "order/list",
+          "style": {
+            "navigationBarTitleText": "我的订单",
+            "enablePullDownRefresh": true
+          }
+        },
+        {
+          "path": "order/detail",
+          "style": {
+            "navigationBarTitleText": "订单详情"
+          }
+        }
+      ]
+    },
+    {
+      "root": "pagesC",
+      "pages": [
+        {
+          "path": "user/address/list",
+          "style": {
+            "navigationBarTitleText": "收货地址"
+          }
+        },
+        {
+          "path": "user/profile",
+          "style": {
+            "navigationBarTitleText": "个人信息",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "user/coupon/list",
+          "style": {
+            "navigationBarTitleText": "我的优惠券"
+          }
+        }
+      ]
+    },
+    {
+      "root": "pagesD",
+      "pages": [
+        {
+          "path": "seller/index",
+          "style": {
+            "navigationBarTitleText": "商家中心",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "seller/shop",
+          "style": {
+            "navigationBarTitleText": "店铺管理"
+          }
+        },
+        {
+          "path": "seller/product-list",
+          "style": {
+            "navigationBarTitleText": "商品管理",
+            "enablePullDownRefresh": true
+          }
+        },
+        {
+          "path": "seller/product-edit",
+          "style": {
+            "navigationBarTitleText": "编辑商品"
+          }
+        },
+        {
+          "path": "seller/orders",
+          "style": {
+            "navigationBarTitleText": "订单管理",
+            "enablePullDownRefresh": true
+          }
+        },
+        {
+          "path": "seller/promotions",
+          "style": {
+            "navigationBarTitleText": "营销活动",
+            "enablePullDownRefresh": true
+          }
+        },
+        {
+          "path": "seller/finance",
+          "style": {
+            "navigationBarTitleText": "财务中心"
+          }
+        }
+      ]
+    },
+    {
+      "root": "pagesE",
+      "pages": [
+        {
+          "path": "admin/index",
+          "style": {
+            "navigationBarTitleText": "管理后台",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "admin/products",
+          "style": {
+            "navigationBarTitleText": "商品管理",
+            "enablePullDownRefresh": true
+          }
+        },
+        {
+          "path": "admin/orders",
+          "style": {
+            "navigationBarTitleText": "订单管理",
+            "enablePullDownRefresh": true
+          }
+        },
+        {
+          "path": "admin/users",
+          "style": {
+            "navigationBarTitleText": "用户管理",
+            "enablePullDownRefresh": true
+          }
+        }
+      ]
+    }
+  ],
+
+  "preloadRule": {
+    "pages/home/home": {
+      "network": "all",
+      "packages": ["pagesA"]
+    },
+    "pages/cart/cart": {
+      "network": "all",
+      "packages": ["pagesB"]
+    },
+    "pages/user/user": {
+      "network": "all",
+      "packages": ["pagesC"]
+    }
+  },
+
+  "tabBar": {
+    "color": "#999999",
+    "selectedColor": "#E1251B",
+    "borderStyle": "black",
+    "backgroundColor": "#ffffff",
+    "height": "50px",
+    "fontSize": "10px",
+    "iconWidth": "24px",
+    "list": [
+      {
+        "pagePath": "pages/home/home",
+        "text": "首页",
+        "iconPath": "static/icons/home.png",
+        "selectedIconPath": "static/icons/home-active.png"
+      },
+      {
+        "pagePath": "pages/category/category",
+        "text": "分类",
+        "iconPath": "static/icons/category.png",
+        "selectedIconPath": "static/icons/category-active.png"
+      },
+      {
+        "pagePath": "pages/cart/cart",
+        "text": "购物车",
+        "iconPath": "static/icons/cart.png",
+        "selectedIconPath": "static/icons/cart-active.png"
+      },
+      {
+        "pagePath": "pages/user/user",
+        "text": "我的",
+        "iconPath": "static/icons/user.png",
+        "selectedIconPath": "static/icons/user-active.png"
+      }
+    ]
+  },
+
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "Shopper",
+    "navigationBarBackgroundColor": "#FFFFFF",
+    "backgroundColor": "#F5F5F5",
+    "backgroundTextStyle": "dark",
+    "rpxCalcMaxDeviceWidth": 960,
+    "rpxCalcBaseDeviceWidth": 375
+  },
+
+  "easycom": {
+    "autoscan": true,
+    "custom": {}
+  },
+
+  "condition": {
+    "current": 0,
+    "list": [
+      {
+        "name": "首页",
+        "path": "pages/home/home"
+      },
+      {
+        "name": "商品详情",
+        "path": "pagesA/product/detail",
+        "query": "id=10001"
+      },
+      {
+        "name": "登录",
+        "path": "pages/login/login"
+      }
+    ]
+  }
+}
