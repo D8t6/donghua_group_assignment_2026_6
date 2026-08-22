@@ -21,7 +21,6 @@
           </view>
           <text v-if="a.id === selectedAddress.id" class="picked">✓</text>
         </view>
-        <button class="manage-addr-btn" @click="goManageAddress">+ 管理收货地址</button>
       </view>
     </view>
 
@@ -128,10 +127,6 @@ export default {
     pickAddress(a) {
       this.selectedAddress = a
       this.showAddrPicker = false
-    },
-    goManageAddress() {
-      this.showAddrPicker = false
-      uni.navigateTo({ url: '/pages/address/list' })
     },
     async submit() {
       if (!this.items.length) {
@@ -254,18 +249,6 @@ export default {
   color: #e1251b;
   font-size: 36rpx;
   font-weight: 700;
-}
-.manage-addr-btn {
-  margin-top: 24rpx;
-  height: 76rpx;
-  line-height: 76rpx;
-  border-radius: 38rpx;
-  background-color: #fff5f4;
-  color: #e1251b;
-  font-size: 26rpx;
-}
-.manage-addr-btn::after {
-  border: none;
 }
 .card-title {
   font-size: 28rpx;

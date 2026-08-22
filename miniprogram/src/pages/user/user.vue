@@ -5,7 +5,7 @@
       <view class="avatar">👤</view>
       <view class="user-info">
         <text class="nickname">{{ isLogin ? (user.nickname || user.username) : '未登录' }}</text>
-        <text class="sub">{{ isLogin ? '欢迎回来' : '登录后可查看订单与售后' }}</text>
+        <text class="sub">{{ isLogin ? '欢迎回来' : '登录后可查看订单' }}</text>
       </view>
       <text v-if="!isLogin" class="arrow">›</text>
     </view>
@@ -33,7 +33,6 @@ export default {
       user: null,
       menus: [
         { key: 'order', icon: '📦', text: '我的订单' },
-        { key: 'refund', icon: '↩️', text: '退款/售后' },
         { key: 'address', icon: '📍', text: '收货地址' },
         { key: 'coupon', icon: '🎫', text: '优惠券' }
       ]
@@ -56,8 +55,8 @@ export default {
         uni.showToast({ title: '请先登录', icon: 'none' })
         return
       }
-      if (m.key === 'order' || m.key === 'refund') {
-        uni.navigateTo({ url: '/pages/order/list' + (m.key === 'refund' ? '?tab=refund' : '') })
+      if (m.key === 'order') {
+        uni.navigateTo({ url: '/pages/order/list' })
       } else if (m.key === 'address') {
         uni.navigateTo({ url: '/pages/address/list' })
       } else {

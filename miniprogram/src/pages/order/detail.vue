@@ -55,26 +55,6 @@
         </view>
       </view>
 
-      <!-- 退款信息 -->
-      <view class="card" v-if="order.status === 'refunding' || order.status === 'refunded'">
-        <view class="card-title">退款信息</view>
-        <view class="info-row">
-          <text class="info-label">退款原因</text>
-          <text class="info-value">{{ order.refundReason || '未填写' }}</text>
-        </view>
-        <view class="info-row">
-          <text class="info-label">申请时间</text>
-          <text class="info-value">{{ order.refundApplyTime }}</text>
-        </view>
-        <view class="info-row" v-if="order.refundReviewTime">
-          <text class="info-label">处理时间</text>
-          <text class="info-value">{{ order.refundReviewTime }}</text>
-        </view>
-        <view class="refund-tip" v-if="order.status === 'refunding'">
-          退款申请已提交，等待商家/管理员审核。如长时间未处理，请联系平台客服。
-        </view>
-      </view>
-
       <!-- 订单进度时间线 -->
       <view class="card">
         <view class="card-title">订单进度</view>
@@ -131,7 +111,6 @@
       <view class="bottom-bar" v-if="showActions">
         <button v-if="order.status === 'pending_payment'" class="act-btn ghost" @click="cancel">取消订单</button>
         <button v-if="order.status === 'pending_payment'" class="act-btn primary" @click="payOrder">去支付</button>
-        <button v-if="order.status === 'pending_ship' || order.status === 'pending_receipt'" class="act-btn ghost" @click="applyRefund">申请退款</button>
         <button v-if="order.status === 'pending_receipt'" class="act-btn primary" @click="confirmReceipt">确认收货</button>
       </view>
     </block>
@@ -139,7 +118,7 @@
 </template>
 
 <script>
-import { getOrderDetail, cancelOrder, confirmReceipt, applyRefund, pay } from '../../api/order'
+import { getOrderDetail, cancelOrder, confirmReceipt, pay } from '../../api/order'
 import { resolveImage } from '../../config'
 import { formatPrice } from '../../utils/format'
 
@@ -155,9 +134,7 @@ export default {
         pending_ship: { text: '待发货', color: '#e1251b', tip: '商家正在备货' },
         pending_receipt: { text: '待收货', color: '#2196f3', tip: '商品已发出，请留意查收' },
         completed: { text: '已完成', color: '#4caf50', tip: '交易完成，感谢购买' },
-        cancelled: { text: '已取消', color: '#9e9e9e', tip: '订单已取消' },
-        refunding: { text: '退款中', color: '#ff9800', tip: '退款申请审核中' },
-        refunded: { text: '已退款', color: '#4caf50', tip: '退款已完成' }
+        cancelled: { text: '已取消', color: '#9e9e9e', tip: '订单已取消' }
       }
     }
   },
@@ -172,10 +149,6 @@ export default {
       list.push({ title: '支付成功', time: o.paymentTime, done: !!o.paymentTime })
       list.push({ title: '商品发货', time: o.deliveryTime, done: !!o.deliveryTime })
       list.push({ title: '确认收货', time: o.confirmTime, done: !!o.confirmTime })
-      if (o.status === 'refunding' || o.status === 'refunded') {
-        list.push({ title: '申请退款', time: o.refundApplyTime, done: true })
-        list.push({ title: '退款完成', time: o.refundReviewTime, done: !!o.refundReviewTime })
-      }
       return list
     },
     showActions() {
@@ -244,22 +217,6 @@ export default {
         this.load()
       } catch (e) {}
     },
-    applyRefund() {
-      uni.showModal({
-        title: '申请退款',
-        editable: true,
-        placeholderText: '请输入退款原因',
-        success: async (res) => {
-          if (res.confirm) {
-            try {
-              await applyRefund(this.orderId, { reason: res.content || '不想要了' })
-              uni.showToast({ title: '已提交退款申请', icon: 'none' })
-              this.load()
-            } catch (e) {}
-          }
-        }
-      })
-    }
   }
 }
 </script>
@@ -411,15 +368,6 @@ export default {
   text-align: right;
   margin-left: 20rpx;
   word-break: break-all;
-}
-.refund-tip {
-  margin-top: 16rpx;
-  padding: 16rpx;
-  background-color: #fff7e6;
-  border-radius: 8rpx;
-  font-size: 24rpx;
-  color: #ff9800;
-  line-height: 1.5;
 }
 .timeline {
   padding: 8rpx 0;

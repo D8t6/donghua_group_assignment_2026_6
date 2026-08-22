@@ -52,7 +52,6 @@
         <view class="order-actions" v-if="order.status === 'pending_payment' || order.status === 'pending_ship' || order.status === 'pending_receipt'">
           <button v-if="order.status === 'pending_payment'" class="act-btn ghost" @click="cancel(order)">取消订单</button>
           <button v-if="order.status === 'pending_payment'" class="act-btn primary" @click="payOrder(order)">去支付</button>
-          <button v-if="order.status === 'pending_ship' || order.status === 'pending_receipt'" class="act-btn ghost" @click="applyRefund(order)">申请退款</button>
           <button v-if="order.status === 'pending_receipt'" class="act-btn primary" @click="confirmReceipt(order)">确认收货</button>
         </view>
       </view>
@@ -61,7 +60,7 @@
 </template>
 
 <script>
-import { getOrderList, cancelOrder, confirmReceipt, applyRefund, pay } from '../../api/order'
+import { getOrderList, cancelOrder, confirmReceipt, pay } from '../../api/order'
 import { resolveImage } from '../../config'
 import { formatPrice } from '../../utils/format'
 
@@ -76,21 +75,16 @@ export default {
         { key: 'pending_payment', text: '待支付' },
         { key: 'pending_ship', text: '待发货' },
         { key: 'pending_receipt', text: '待收货' },
-        { key: 'completed', text: '已完成' },
-        { key: 'refund', text: '退款/售后' }
+        { key: 'completed', text: '已完成' }
       ]
     }
   },
   computed: {
     filteredList() {
       if (this.activeTab === 'all') return this.list
-      if (this.activeTab === 'refund') return this.list.filter(o => o.status === 'refunding' || o.status === 'refunded')
       if (this.activeTab === 'completed') return this.list.filter(o => o.status === 'completed' || o.status === 'cancelled')
       return this.list.filter(o => o.status === this.activeTab)
     }
-  },
-  onLoad(options) {
-    if (options.tab === 'refund') this.activeTab = 'refund'
   },
   onShow() {
     this.load()
@@ -106,9 +100,7 @@ export default {
         pending_ship: '待发货',
         pending_receipt: '待收货',
         completed: '已完成',
-        cancelled: '已取消',
-        refunding: '退款中',
-        refunded: '已退款'
+        cancelled: '已取消'
       }
       return map[status] || status
     },
@@ -169,22 +161,6 @@ export default {
         this.load()
       } catch (e) {}
     },
-    applyRefund(order) {
-      uni.showModal({
-        title: '申请退款',
-        editable: true,
-        placeholderText: '请输入退款原因',
-        success: async (res) => {
-          if (res.confirm) {
-            try {
-              await applyRefund(order.id, { reason: res.content || '不想要了' })
-              uni.showToast({ title: '已提交退款申请', icon: 'none' })
-              this.load()
-            } catch (e) {}
-          }
-        }
-      })
-    }
   }
 }
 </script>
