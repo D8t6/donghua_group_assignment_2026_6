@@ -1,0 +1,112 @@
+.navbar[data-v-e328f602] {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 999;
+  background-color: #FFFFFF;
+}
+.navbar-content[data-v-e328f602] {
+  display: flex;
+  align-items: center;
+  height: 44px;
+  padding: 0 0.5rem;
+}
+.navbar-back[data-v-e328f602] {
+  width: 2.5rem;
+  height: 2.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.back-icon[data-v-e328f602] {
+  font-size: 1.5rem;
+  color: #222222;
+  font-weight: bold;
+}
+.navbar-title[data-v-e328f602] {
+  flex: 1;
+  text-align: center;
+}
+.title-text[data-v-e328f602] {
+  font-size: 1.0625rem;
+  font-weight: 600;
+  color: #222222;
+}
+.navbar-right[data-v-e328f602] {
+  width: 2.5rem;
+}
+.image[data-v-3016a344] {
+  display: block;
+}
+.profile-page[data-v-319089d1] {
+  min-height: 100vh;
+  background: #F5F5F5;
+}
+.avatar-section[data-v-319089d1] {
+  display: flex;
+  justify-content: center;
+  padding: 1.5rem 0 1rem;
+}
+.avatar-wrapper[data-v-319089d1] {
+  position: relative;
+  width: 4.375rem;
+  height: 4.375rem;
+  border-radius: 50%;
+  overflow: hidden;
+}
+.avatar-overlay[data-v-319089d1] {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 1.25rem;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.avatar-edit-icon[data-v-319089d1] {
+  font-size: 0.625rem;
+  color: #FFFFFF;
+}
+.form-section[data-v-319089d1] {
+  background: #FFFFFF;
+  margin: 0 1rem;
+  border-radius: 0.5rem;
+}
+.form-item[data-v-319089d1] {
+  display: flex;
+  align-items: center;
+  padding: 1rem;
+  border-bottom: 0.03125rem solid #F5F5F5;
+}
+.form-item[data-v-319089d1]:last-child {
+  border-bottom: none;
+}
+.form-label[data-v-319089d1] {
+  font-size: 0.875rem;
+  color: #222222;
+  width: 4.375rem;
+  flex-shrink: 0;
+}
+.form-input[data-v-319089d1] {
+  flex: 1;
+  font-size: 0.875rem;
+  color: #333333;
+  text-align: right;
+}
+.save-btn[data-v-319089d1] {
+  margin: 2rem 1rem 0;
+  height: 3rem;
+  background: linear-gradient(135deg, #E1251B, #FF6A00);
+  border-radius: 31.21875rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.save-text[data-v-319089d1] {
+  font-size: 1rem;
+  color: #FFFFFF;
+  font-weight: 600;
+}

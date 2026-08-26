@@ -1,0 +1,172 @@
+.user-page[data-v-99b0ba47] {
+  min-height: 100vh;
+  background: #F5F5F5;
+}
+.user-header[data-v-99b0ba47] {
+  background: linear-gradient(135deg, #E1251B, #FF6A00);
+  padding: 2.5rem 1rem 1.5rem;
+}
+.user-info[data-v-99b0ba47] {
+  display: flex;
+  align-items: center;
+}
+.avatar[data-v-99b0ba47] {
+  width: 4rem;
+  height: 4rem;
+  border-radius: 50%;
+  border: 0.125rem solid rgba(255, 255, 255, 0.5);
+}
+.avatar-placeholder[data-v-99b0ba47] {
+  width: 4rem;
+  height: 4rem;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+}
+.info[data-v-99b0ba47] {
+  margin-left: 1rem;
+}
+.nickname[data-v-99b0ba47] {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: #FFFFFF;
+  display: block;
+}
+.phone[data-v-99b0ba47] {
+  font-size: 0.8125rem;
+  color: rgba(255, 255, 255, 0.8);
+  margin-top: 0.25rem;
+  display: block;
+}
+.login-tip[data-v-99b0ba47] {
+  font-size: 1rem;
+  color: #FFFFFF;
+  font-weight: 600;
+}
+.order-section[data-v-99b0ba47] {
+  background: #FFFFFF;
+  margin: 0.75rem 1rem;
+  border-radius: 0.5rem;
+  padding: 0.75rem;
+}
+.section-header[data-v-99b0ba47] {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.75rem;
+}
+.section-title[data-v-99b0ba47] {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: #222222;
+}
+.section-more[data-v-99b0ba47] {
+  font-size: 0.75rem;
+  color: #999999;
+}
+.order-icons[data-v-99b0ba47] {
+  display: flex;
+}
+.order-icon[data-v-99b0ba47] {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.icon[data-v-99b0ba47] {
+  font-size: 1.5rem;
+  margin-bottom: 0.375rem;
+}
+.icon-text[data-v-99b0ba47] {
+  font-size: 0.75rem;
+  color: #666666;
+}
+
+/* 账户余额卡片 */
+.balance-section[data-v-99b0ba47] {
+  background: #FFFFFF;
+  margin: 0 1rem 0.75rem;
+  border-radius: 0.5rem;
+  padding: 0.875rem 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.balance-left[data-v-99b0ba47] {
+  display: flex;
+  flex-direction: column;
+}
+.balance-label[data-v-99b0ba47] {
+  font-size: 0.75rem;
+  color: #999999;
+  margin-bottom: 0.25rem;
+}
+.balance-amount[data-v-99b0ba47] {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #E1251B;
+}
+.balance-right[data-v-99b0ba47] {
+  display: flex;
+  gap: 0.5rem;
+}
+.balance-btn[data-v-99b0ba47] {
+  padding: 0.375rem 1rem;
+  border-radius: 1rem;
+  border: 0.03125rem solid #E1251B;
+}
+.recharge-btn[data-v-99b0ba47] {
+  background: #E1251B;
+}
+.recharge-btn .balance-btn-text[data-v-99b0ba47] {
+  color: #FFFFFF;
+}
+.withdraw-btn[data-v-99b0ba47] {
+  background: #FFFFFF;
+}
+.withdraw-btn .balance-btn-text[data-v-99b0ba47] {
+  color: #E1251B;
+}
+.balance-btn-text[data-v-99b0ba47] {
+  font-size: 0.75rem;
+}
+.menu-section[data-v-99b0ba47] {
+  background: #FFFFFF;
+  margin: 0 1rem 0.75rem;
+  border-radius: 0.5rem;
+}
+.menu-item[data-v-99b0ba47] {
+  display: flex;
+  align-items: center;
+  padding: 1rem;
+  border-bottom: 0.03125rem solid #F5F5F5;
+}
+.menu-item[data-v-99b0ba47]:last-child {
+  border-bottom: none;
+}
+.menu-icon[data-v-99b0ba47] {
+  font-size: 1.125rem;
+  margin-right: 0.75rem;
+}
+.menu-text[data-v-99b0ba47] {
+  flex: 1;
+  font-size: 0.875rem;
+  color: #222222;
+}
+.menu-arrow[data-v-99b0ba47] {
+  font-size: 0.875rem;
+  color: #CCCCCC;
+}
+.logout-btn[data-v-99b0ba47] {
+  margin: 1.5rem 1rem;
+  height: 3rem;
+  background: #FFFFFF;
+  border-radius: 31.21875rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.9375rem;
+  color: #E1251B;
+}

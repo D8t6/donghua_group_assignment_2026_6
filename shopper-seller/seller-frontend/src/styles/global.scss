@@ -1,0 +1,54 @@
+/* 全局样式：统一 Element Plus 主题为京东红 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #app {
+  height: 100%;
+}
+
+body {
+  font-family: 'PingFang SC', 'Helvetica Neue', Arial, 'Microsoft YaHei', sans-serif;
+  color: var(--color-text-primary);
+  background: var(--color-bg-page);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Element Plus 主色覆盖为京东红 */
+:root {
+  --el-color-primary: #E1251B;
+  --el-color-primary-light-3: #ee6a62;
+  --el-color-primary-light-5: #f39993;
+  --el-color-primary-light-7: #f8c4c1;
+  --el-color-primary-light-8: #fad9d7;
+  --el-color-primary-light-9: #fdeded;
+  --el-color-primary-dark-2: #c91611;
+}
+
+/* 通用后台页面标题 */
+.admin-page {
+  padding: 20px;
+
+  .admin-page-title {
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin-bottom: 24px;
+  }
+}
+
+/* 通用白色卡片 */
+.page-card {
+  background: var(--color-bg-card);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+  margin-bottom: 16px;
+}
+
+/* 表格操作按钮间距 */
+.table-actions {
+  display: inline-flex;
+  gap: 8px;
+}

@@ -1,0 +1,70 @@
+// ==================== 品牌色 ====================
+$brand-primary: #E1251B;
+$brand-primary-dark: #C91611;
+$brand-primary-light: #f89898;
+$brand-accent: #FF6A00;
+
+// ==================== 功能色 ====================
+$color-success: #00B578;
+$color-warning: #FF6A00;
+$color-danger: #E1251B;
+$color-info: #909399;
+
+// ==================== 背景色 ====================
+$bg-page: #F5F5F5;
+$bg-card: #FFFFFF;
+$bg-tag: #FFF0E6;
+$bg-skeleton: #f0f0f0;
+
+// ==================== 文字色 ====================
+$text-primary: #222222;
+$text-secondary: #666666;
+$text-light: #999999;
+$text-white: #FFFFFF;
+$text-price: #E1251B;
+
+// ==================== 边框色 ====================
+$border-color: #EEEEEE;
+$border-color-light: #F5F5F5;
+
+// ==================== 字号 ====================
+$font-size-xs: 20rpx;
+$font-size-sm: 24rpx;
+$font-size-base: 28rpx;
+$font-size-md: 30rpx;
+$font-size-lg: 32rpx;
+$font-size-xl: 36rpx;
+$font-size-xxl: 40rpx;
+$font-size-title: 44rpx;
+
+// ==================== 字重 ====================
+$font-weight-normal: 400;
+$font-weight-medium: 500;
+$font-weight-bold: 700;
+$font-weight-heavy: 900;
+
+// ==================== 间距 ====================
+$spacing-xs: 8rpx;
+$spacing-sm: 16rpx;
+$spacing-base: 24rpx;
+$spacing-md: 32rpx;
+$spacing-lg: 40rpx;
+$spacing-xl: 48rpx;
+
+// ==================== 圆角 ====================
+$radius-xs: 4rpx;
+$radius-sm: 8rpx;
+$radius-base: 12rpx;
+$radius-md: 16rpx;
+$radius-lg: 20rpx;
+$radius-xl: 24rpx;
+$radius-round: 999rpx;
+
+// ==================== 阴影 ====================
+$shadow-sm: 0 2rpx 8rpx rgba(0, 0, 0, 0.06);
+$shadow-base: 0 4rpx 16rpx rgba(0, 0, 0, 0.08);
+$shadow-lg: 0 8rpx 24rpx rgba(0, 0, 0, 0.1);
+$shadow-xl: 0 16rpx 48rpx rgba(0, 0, 0, 0.12);
+
+// ==================== 渐变 ====================
+$gradient-primary: linear-gradient(135deg, $brand-primary, $brand-accent);

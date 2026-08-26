@@ -1,0 +1,246 @@
+.empty-container[data-v-37d761b5] {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 3.75rem 1.25rem;
+}
+.empty-icon[data-v-37d761b5] {
+  width: 7.5rem;
+  height: 7.5rem;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.empty-emoji[data-v-37d761b5] {
+  font-size: 3.75rem;
+}
+.empty-text[data-v-37d761b5] {
+  font-size: 0.875rem;
+  color: #999999;
+}
+.empty-action[data-v-37d761b5] {
+  margin-top: 1rem;
+  padding: 0.5rem 1.5rem;
+  border-radius: 31.21875rem;
+  background: linear-gradient(135deg, #E1251B, #FF6A00);
+}
+.empty-action-text[data-v-37d761b5] {
+  font-size: 0.875rem;
+  color: #FFFFFF;
+}
+.price-container[data-v-c05d53fe] {
+  display: flex;
+  align-items: baseline;
+}
+.price-symbol[data-v-c05d53fe] {
+  font-size: 0.625rem;
+  color: #E1251B;
+  font-weight: 700;
+}
+.price-value[data-v-c05d53fe] {
+  font-size: 1.125rem;
+  color: #E1251B;
+  font-weight: 700;
+}
+.price-decimal[data-v-c05d53fe] {
+  font-size: 0.75rem;
+  color: #E1251B;
+  font-weight: 700;
+}
+.original-price[data-v-c05d53fe] {
+  font-size: 0.6875rem;
+  color: #999999;
+  text-decoration: line-through;
+  margin-left: 0.375rem;
+}
+.cart-item[data-v-5cc21c5a] {
+  display: flex;
+  align-items: center;
+  padding: 0.75rem;
+  background: #FFFFFF;
+  border-bottom: 0.03125rem solid #F5F5F5;
+}
+.checkbox-wrapper[data-v-5cc21c5a] {
+  padding: 0.5rem;
+}
+.checkbox[data-v-5cc21c5a] {
+  width: 1.25rem;
+  height: 1.25rem;
+  border-radius: 50%;
+  border: 0.0625rem solid #DDDDDD;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.checkbox.checked[data-v-5cc21c5a] {
+  background: #E1251B;
+  border-color: #E1251B;
+}
+.check-icon[data-v-5cc21c5a] {
+  font-size: 0.75rem;
+  color: #FFFFFF;
+}
+.item-image[data-v-5cc21c5a] {
+  width: 5.625rem;
+  height: 5.625rem;
+  border-radius: 0.25rem;
+  margin: 0 0.75rem;
+}
+.item-info[data-v-5cc21c5a] {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 5.625rem;
+}
+.item-name[data-v-5cc21c5a] {
+  font-size: 0.8125rem;
+  color: #222222;
+  line-height: 1.4;
+}
+.item-spec[data-v-5cc21c5a] {
+  font-size: 0.6875rem;
+  color: #999999;
+  margin-top: 0.25rem;
+}
+.item-bottom[data-v-5cc21c5a] {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.quantity-control[data-v-5cc21c5a] {
+  display: flex;
+  align-items: center;
+  border: 0.03125rem solid #EEEEEE;
+  border-radius: 0.25rem;
+}
+.qty-btn[data-v-5cc21c5a] {
+  width: 1.75rem;
+  height: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.875rem;
+  color: #222222;
+}
+.qty-value[data-v-5cc21c5a] {
+  width: 2rem;
+  text-align: center;
+  font-size: 0.8125rem;
+  color: #222222;
+  border-left: 0.03125rem solid #EEEEEE;
+  border-right: 0.03125rem solid #EEEEEE;
+  height: 1.5rem;
+  line-height: 1.5rem;
+}
+.delete-btn[data-v-5cc21c5a] {
+  padding: 0.5rem;
+}
+.delete-icon[data-v-5cc21c5a] {
+  font-size: 0.875rem;
+  color: #999999;
+}
+.delete-action[data-v-5cc21c5a] {
+  padding: 0.25rem 0.75rem;
+}
+.delete-action-text[data-v-5cc21c5a] {
+  font-size: 0.75rem;
+  color: #E1251B;
+}
+.cart-page[data-v-fb6ea9e5] {
+  min-height: 100vh;
+  background: #F5F5F5;
+  padding-bottom: 3.75rem;
+}
+.header[data-v-fb6ea9e5] {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 1rem;
+  background: #FFFFFF;
+}
+.title[data-v-fb6ea9e5] {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: #222222;
+}
+.edit-btn[data-v-fb6ea9e5] {
+  font-size: 0.875rem;
+  color: #666666;
+}
+.cart-scroll[data-v-fb6ea9e5] {
+  height: calc(100vh - 6.25rem);
+}
+.empty[data-v-fb6ea9e5] {
+  padding: 3.75rem 0;
+}
+.bottom-bar[data-v-fb6ea9e5] {
+  position: fixed;
+  bottom: 3.4375rem;
+  left: 0;
+  right: 0;
+  height: 3.125rem;
+  background: #FFFFFF;
+  display: flex;
+  align-items: center;
+  padding: 0 1rem;
+  border-top: 0.03125rem solid #F5F5F5;
+  z-index: 100;
+}
+.select-all[data-v-fb6ea9e5] {
+  display: flex;
+  align-items: center;
+}
+.checkbox[data-v-fb6ea9e5] {
+  width: 1.25rem;
+  height: 1.25rem;
+  border-radius: 50%;
+  border: 0.0625rem solid #DDDDDD;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.checkbox.checked[data-v-fb6ea9e5] {
+  background: #E1251B;
+  border-color: #E1251B;
+}
+.check-icon[data-v-fb6ea9e5] {
+  font-size: 0.75rem;
+  color: #FFFFFF;
+}
+.select-text[data-v-fb6ea9e5] {
+  font-size: 0.875rem;
+  color: #666666;
+  margin-left: 0.375rem;
+}
+.total-section[data-v-fb6ea9e5] {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+.total-label[data-v-fb6ea9e5] {
+  font-size: 0.875rem;
+  color: #222222;
+}
+.checkout-btn[data-v-fb6ea9e5] {
+  margin-left: 0.75rem;
+  padding: 0.5rem 1.5rem;
+  background: #E1251B;
+  border-radius: 31.21875rem;
+  font-size: 0.875rem;
+  color: #FFFFFF;
+}
+.checkout-btn.disabled[data-v-fb6ea9e5] {
+  opacity: 0.6;
+}
+.delete-btn-edit[data-v-fb6ea9e5] {
+  margin-left: auto;
+  padding: 0.5rem 2rem;
+  background: #E1251B;
+  border-radius: 31.21875rem;
+  font-size: 0.875rem;
+  color: #FFFFFF;
+}
